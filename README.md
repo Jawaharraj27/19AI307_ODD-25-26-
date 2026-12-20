@@ -27,8 +27,8 @@ To write a Java program that demonstrates the use of variables, data types, oper
  ```
 /*
 Program to implement variables and Operators using Java
-Developed by: HARITHA RAMESH
-RegisterNumber: 212223100011
+Developed by: JAWAHAR RAJ N
+RegisterNumber: 212223240057
 */
 ```
 
